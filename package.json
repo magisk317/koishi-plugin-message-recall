@@ -1,0 +1,30 @@
+{
+  "name": "koishi-plugin-message-recall",
+  "version": "0.1.0",
+  "description": "Reusable message recall helper for Koishi plugins",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "koishi",
+    "plugin",
+    "recall",
+    "message",
+    "bot"
+  ],
+  "author": "magisk317",
+  "license": "MIT",
+  "peerDependencies": {
+    "koishi": "^4.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
